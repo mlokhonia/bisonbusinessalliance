@@ -998,9 +998,9 @@ html {
 }
 
 .page-head.page-head-work h1 {
-  font-size: clamp(4rem, 8.8vw, 9rem);
-  line-height: 1.06;
-  max-width: 100%;
+  font-size: clamp(3.2rem, 5.2vw, 5.5rem) !important;
+  line-height: 1.08 !important;
+  max-width: 76rem !important;
 }
 
 /* MOBILE RESPONSIVENESS */
