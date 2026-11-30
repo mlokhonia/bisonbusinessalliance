@@ -990,67 +990,25 @@ html {
   margin-top: 1.2rem;
 }
 
-/* OUR WORK PAGE HEADER ADJUSTMENT */
+/* OUR WORK PAGE HEADER */
 
-.page-head-work .wrap {
+.page-head.page-head-work .wrap {
   padding-top: 4.5rem;
   padding-bottom: 4.5rem;
 }
 
-.page-head-work h1 {
-  max-width: 76rem;
-  font-size: clamp(3.5rem, 5.5vw, 6rem);
-  line-height: 1.05;
-}
-
-.page-head-work p {
-  max-width: 45rem;
-  margin-top: 1.2rem;
-}
-
-/* MOBILE ADJUSTMENT */
-
-@media (max-width: 52rem) {
-  .page-head-work .wrap {
-    padding-top: 3.5rem;
-    padding-bottom: 3.5rem;
-  }
-
-  .page-head-work h1 {
-    font-size: clamp(3rem, 8vw, 4.5rem);
-  }
-}
-
-
-/* DEFINITIVE OUR WORK HEADER FIX */
-
-.page-head.page-head-work .wrap {
-  padding-top: 4rem !important;
-  padding-bottom: 4rem !important;
-}
-
 .page-head.page-head-work h1 {
-  font-size: clamp(2.8rem, 4vw, 3.8rem) !important;
-  line-height: 1.08 !important;
-  max-width: 100% !important;
-  margin: 0 !important;
+  font-size: clamp(4rem, 8.8vw, 9rem);
+  line-height: 1.06;
+  max-width: 100%;
 }
 
-.page-head.page-head-work p {
-  max-width: 45rem;
-  margin-top: 1.2rem !important;
-}
+/* MOBILE RESPONSIVENESS */
 
-/* MOBILE */
 @media (max-width: 52rem) {
   .page-head.page-head-work .wrap {
-    padding-top: 3rem !important;
-    padding-bottom: 3rem !important;
-  }
-
-  .page-head.page-head-work h1 {
-    font-size: clamp(2.5rem, 7vw, 3.5rem) !important;
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
   }
 }
-
 /* END OF STYLESHEET */
