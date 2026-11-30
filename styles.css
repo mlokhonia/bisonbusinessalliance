@@ -990,4 +990,35 @@ html {
   margin-top: 1.2rem;
 }
 
+/* OUR WORK PAGE HEADER ADJUSTMENT */
+
+.page-head-work .wrap {
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+}
+
+.page-head-work h1 {
+  max-width: 76rem;
+  font-size: clamp(3.5rem, 5.5vw, 6rem);
+  line-height: 1.05;
+}
+
+.page-head-work p {
+  max-width: 45rem;
+  margin-top: 1.2rem;
+}
+
+/* MOBILE ADJUSTMENT */
+
+@media (max-width: 52rem) {
+  .page-head-work .wrap {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .page-head-work h1 {
+    font-size: clamp(3rem, 8vw, 4.5rem);
+  }
+}
+
 /* END OF STYLESHEET */
