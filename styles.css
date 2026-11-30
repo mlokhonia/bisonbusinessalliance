@@ -977,4 +977,17 @@ html {
   display: none !important;
 }
 
+.page-head .wrap {
+  padding-top: 4.5rem;
+  padding-bottom: 4.5rem;
+}
+
+.page-head h1 {
+  margin: 0;
+}
+
+.page-head p {
+  margin-top: 1.2rem;
+}
+
 /* END OF STYLESHEET */
