@@ -1021,4 +1021,36 @@ html {
   }
 }
 
+
+/* DEFINITIVE OUR WORK HEADER FIX */
+
+.page-head.page-head-work .wrap {
+  padding-top: 4rem !important;
+  padding-bottom: 4rem !important;
+}
+
+.page-head.page-head-work h1 {
+  font-size: clamp(2.8rem, 4vw, 3.8rem) !important;
+  line-height: 1.08 !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+
+.page-head.page-head-work p {
+  max-width: 45rem;
+  margin-top: 1.2rem !important;
+}
+
+/* MOBILE */
+@media (max-width: 52rem) {
+  .page-head.page-head-work .wrap {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+
+  .page-head.page-head-work h1 {
+    font-size: clamp(2.5rem, 7vw, 3.5rem) !important;
+  }
+}
+
 /* END OF STYLESHEET */
