@@ -1,0 +1,32 @@
+main > .page-head > .wrap {
+  min-block-size: clamp(22rem, 33vw, 26.5rem);
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+
+.page-head > .wrap > h1 {
+  max-width: 100%;
+}
+
+.page-head > .wrap > p {
+  font-size: clamp(1rem, 2.2vw, 1.2rem);
+}
+
+@media (max-width: 22rem) {
+  .page-head > .wrap > h1 { font-size: 2.75rem; }
+}
+
+.tier-card.diamond {
+  --tier-color: #9ac4db;
+}
+
+.tier-card img.tier-logo {
+  width: min(100%, 9rem);
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.tier-card .tier-partner-logo {
+  display: block;
+  padding: .35rem .1rem;
+  background: transparent;
+}
