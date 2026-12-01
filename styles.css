@@ -135,8 +135,39 @@ details p { margin-top: .8rem; }
 html { scroll-padding-top: 10rem; }
 .section-intro { margin-top: 1rem; }
 .feature-photo { object-position: center 45%; max-height: 39rem; }
-.leadership-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+.leadership-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem; }
 .leadership-grid h2 { font-size: clamp(2rem, 3vw, 3rem); }
+.leadership-section { border-top: 1px solid #88734e; padding-top: 1.5rem; }
+.leadership-intro { margin-top: .75rem; }
+.leadership-people { display: grid; gap: 1rem; margin-top: 1.25rem; }
+.leader {
+  display: grid;
+  grid-template-columns: clamp(4.75rem, 9vw, 7rem) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.leader-photo {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  padding: .25rem;
+  border: 1px solid var(--line);
+  background: #eae3d2;
+  color: var(--muted);
+  font-size: .75rem;
+  text-align: center;
+}
+.leader-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--portrait) center / cover no-repeat;
+}
+.leader-info h3 { font-size: clamp(1.5rem, 2.4vw, 2.1rem); }
+.leader-info p { margin-top: .4rem; color: var(--muted); }
 .tier-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));

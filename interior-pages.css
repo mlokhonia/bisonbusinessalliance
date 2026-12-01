@@ -1,18 +1,26 @@
-main > .page-head > .wrap {
+main > .page-head:not(.leadership-banner) > .wrap {
   min-block-size: clamp(22rem, 33vw, 26.5rem);
   padding-block: clamp(2rem, 5vw, 4rem);
 }
 
-.page-head > .wrap > h1 {
+.page-head:not(.leadership-banner) > .wrap > h1 {
   max-width: 100%;
 }
 
-.page-head > .wrap > p {
+.page-head:not(.leadership-banner) > .wrap > p {
   font-size: clamp(1rem, 2.2vw, 1.2rem);
 }
 
 @media (max-width: 22rem) {
-  .page-head > .wrap > h1 { font-size: 2.75rem; }
+  .page-head:not(.leadership-banner) > .wrap > h1 { font-size: 2.75rem; }
+}
+
+.leadership-banner > .wrap {
+  padding-block: clamp(4rem, 8vw, 8rem);
+}
+
+.leadership-banner > .wrap > p {
+  font-size: 1.2rem;
 }
 
 .tier-card.diamond {
