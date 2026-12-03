@@ -205,6 +205,7 @@ td { font-weight: 700; }
   .leadership-grid { grid-template-columns: 1fr; }
 }
 
+.home-work-intro { max-width: 44rem; }
 .home-priorities .card {
   border-top: 0;
   padding-top: 0;
@@ -266,6 +267,8 @@ td { font-weight: 700; }
   .hero p, .hero .actions { margin-top: .75rem; }
 }
 
+.conservation-goals h3 { max-width: 16ch; }
+.goal-icon { display: block; margin-bottom: 1rem; color: var(--forest); }
 .funding-intro { max-width: 42rem; }
 .funding-breakdown {
   --funding-conservation: #274939;
