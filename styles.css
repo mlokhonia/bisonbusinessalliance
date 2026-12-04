@@ -310,3 +310,9 @@ td { font-weight: 700; }
 @media (max-width: 48rem) {
   .funding-breakdown { grid-template-columns: minmax(0, 1fr); }
 }
+
+.partner-tiers-photo {
+  width: 100%;
+  height: auto;
+  align-self: center;
+}
