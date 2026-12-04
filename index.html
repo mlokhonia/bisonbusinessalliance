@@ -8,7 +8,31 @@
   <title>Bison Business Alliance | Businesses for Bison</title>
   <link rel="icon" href="emblem.png" type="image/png">
   <link rel="stylesheet" href="styles.css?v=conservation-goals">
-  
+  <style>
+    .home-partner-badges {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: clamp(.625rem, 2vw, 1.25rem);
+      align-self: center;
+      width: min(100%, 35rem);
+      margin: 0 auto;
+      padding: clamp(1.25rem, 3vw, 3rem);
+      list-style: none;
+    }
+
+    .home-partner-badges li { grid-column: span 2; }
+    .home-partner-badges li:nth-child(4) { grid-column: 2 / span 2; }
+    .home-partner-badges img { width: 100%; height: auto; }
+
+    @media (min-width: 52.01rem) {
+      #partners > .feature-text { grid-area: 1 / 2; }
+      #partners > .home-partner-badges { grid-area: 1 / 1; }
+    }
+
+    @media (max-width: 52rem) {
+      .home-partner-badges { padding-block: 0 clamp(2rem, 7vw, 7rem); }
+    }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -76,13 +100,19 @@
     </section>
 
     <section class="feature band" id="partners" aria-labelledby="home-partners-title">
-      <img class="partner-tiers-photo" src="membership-tiers.png" alt="Five partnership tiers: Community, Supporting, Conservation, Premier, and Distinguished" width="1038" height="191" loading="lazy">
       <div class="feature-text">
         <span class="eyebrow">Partners</span>
         <h2 id="home-partners-title">Put your business behind bison.</h2>
         <p>Businesses can support bison conservation through five partnership tiers, from Community Partner to Distinguished Partner. Your tier is based on your pledged annual contribution.</p>
         <a class="button forest text-link" href="businesses.html">Explore partnership tiers</a>
       </div>
+      <ul class="home-partner-badges" role="list" aria-label="Partnership tiers">
+        <li><img src="partner-community.webp" alt="Community Partner" width="1254" height="1254" loading="lazy"></li>
+        <li><img src="partner-supporting.webp" alt="Supporting Partner" width="1254" height="1254" loading="lazy"></li>
+        <li><img src="partner-conservation.webp" alt="Conservation Partner" width="1254" height="1254" loading="lazy"></li>
+        <li><img src="partner-premier.webp" alt="Premier Partner" width="1254" height="1254" loading="lazy"></li>
+        <li><img src="partner-distinguished.webp" alt="Distinguished Partner" width="1254" height="1254" loading="lazy"></li>
+      </ul>
     </section>
 
     <section class="section" id="leadership" aria-labelledby="home-leadership-title">
